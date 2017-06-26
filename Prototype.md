@@ -1,0 +1,5 @@
+When logged in as any user, the client can use the "Search for Users" function to search for other users in the system. Once another user is selected, it will navigate to their profile. Then the client will be able to follow or unfollow the other user. Users are able to see all of the posts of the people they follow when on their home page. They will all be rendered under "Your Posts". 
+
+Each user will also be able to see who they follow and who follows them by clicking on the respective buttons.
+
+Users will be able to search for exercises using the "Search for Exercises" mechanism. They will then be able to add these exercises to their own profiles so that they can keep track of them. This will be considered their "Exercise Program". Users will be able to keep track of when they finish their exercises for the day, and they will have the option to share a post about it. 
